@@ -7,6 +7,8 @@ using System.Text.Json.Serialization.Metadata;
 
 namespace OSSChatApp
 {
+
+    //https://github.com/ollama/ollama
     internal class OllamaSharpAccessor
     {
         private IChatClient _chatClient;
